@@ -135,6 +135,7 @@
 23. [esperanto.mv.ru](textreview-esperanto-mv-ru.md) (24.02.2026)
 24. [ruarxive.org](textreview-ruarxive-org.md) (01.03.2026)
 25. [Marxists Internet Archive](textreview-marxists-internet-archive.md) (03.03.2026)
+25. [Читальня (lib.paupers.ru)](textreview-lib-paupers-ru.md) (06.12.2026)
 
 ## Форматы
 
